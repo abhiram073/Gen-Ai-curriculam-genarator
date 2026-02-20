@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+ENV/
+env/
+.env
+
+# PDF and Output
+generated_curriculum.pdf
+*.pdf
+
+# AI Models & Cache
+.cache/
+sentence_transformers/
+cat_dog_model.h5
+
+# OS
+.DS_Store
+Thumbs.db
